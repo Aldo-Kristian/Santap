@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+
+    <!-- Tema utama: Material 3, palet hangat Santap. -->
+    <style name="Base.Theme.Santap" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/santap_primary</item>
+        <item name="colorOnPrimary">@color/santap_on_primary</item>
+        <item name="colorPrimaryContainer">@color/santap_primary_container</item>
+        <item name="colorOnPrimaryContainer">@color/santap_text_primary</item>
+        <item name="colorSecondary">@color/santap_secondary</item>
+        <item name="colorOnSecondary">@color/santap_on_secondary</item>
+        <item name="colorSecondaryContainer">@color/santap_primary_container</item>
+        <item name="colorOnSecondaryContainer">@color/santap_text_primary</item>
+        <item name="colorTertiary">@color/santap_accent</item>
+        <item name="colorOnTertiary">@color/santap_text_primary</item>
+
+        <item name="android:colorBackground">@color/santap_background</item>
+        <item name="colorOnBackground">@color/santap_text_primary</item>
+        <item name="colorSurface">@color/santap_surface</item>
+        <item name="colorOnSurface">@color/santap_text_primary</item>
+        <item name="colorSurfaceVariant">@color/santap_placeholder</item>
+        <item name="colorOnSurfaceVariant">@color/santap_text_secondary</item>
+        <item name="colorSurfaceContainer">@color/santap_surface</item>
+        <item name="colorSurfaceContainerHigh">@color/santap_surface</item>
+        <item name="colorOutline">@color/santap_text_secondary</item>
+        <item name="colorOutlineVariant">@color/santap_divider</item>
+
+        <item name="android:windowBackground">@color/santap_background</item>
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:navigationBarColor">@android:color/transparent</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="android:windowActivityTransitions">true</item>
+        <item name="android:windowContentTransitions">true</item>
+
+        <!-- Warna ripple/border konsisten di seluruh aplikasi. -->
+        <item name="colorControlHighlight">@color/santap_ripple</item>
+        <item name="android:fontFamily">sans-serif</item>
+    </style>
+
+    <style name="Theme.Santap" parent="Base.Theme.Santap" tools:targetApi="31" />
+
+    <!-- Splash screen resmi Android 12+ (core-splashscreen). -->
+    <style name="Theme.Santap.Starting" parent="Theme.SplashScreen">
+        <item name="windowSplashScreenBackground">@color/santap_background</item>
+        <item name="windowSplashScreenAnimatedIcon">@drawable/ic_splash_logo</item>
+        <item name="postSplashScreenTheme">@style/Theme.Santap</item>
+    </style>
+
+</resources>

@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="240dp"
+    android:height="180dp"
+    android:viewportWidth="240"
+    android:viewportHeight="180">
+
+    <!-- Lingkaran hangat di belakang ilustrasi -->
+    <path
+        android:fillColor="@color/santap_primary_container"
+        android:pathData="M120,10 A82,82 0 1,1 120,174 A82,82 0 1,1 120,10 Z" />
+
+    <path
+        android:fillColor="@color/santap_accent"
+        android:pathData="M38,32 A6,6 0 1,1 38,44 A6,6 0 1,1 38,32 Z" />
+    <path
+        android:fillColor="@color/santap_secondary"
+        android:pathData="M203,52 A4,4 0 1,1 203,60 A4,4 0 1,1 203,52 Z" />
+    <path
+        android:fillColor="@color/santap_primary"
+        android:pathData="M55,143 A5,5 0 1,1 55,153 A5,5 0 1,1 55,143 Z" />
+
+    <!-- Uap -->
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="@color/santap_secondary"
+        android:strokeLineCap="round"
+        android:strokeWidth="4"
+        android:pathData="M101,80 C97,73 105,69 101,62" />
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="@color/santap_secondary"
+        android:strokeLineCap="round"
+        android:strokeWidth="4"
+        android:pathData="M120,76 C116,68 124,64 120,56" />
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="@color/santap_secondary"
+        android:strokeLineCap="round"
+        android:strokeWidth="4"
+        android:pathData="M139,80 C135,73 143,69 139,62" />
+
+    <!-- Mangkuk -->
+    <path
+        android:fillColor="@color/santap_accent"
+        android:pathData="M82,112 C84,94 100,84 120,84 C140,84 156,94 158,112 Z" />
+    <path
+        android:fillColor="@color/santap_primary"
+        android:pathData="M68,110 H172 C175,110 177,112 177,115 V117 C177,122 173,126 168,126 H72 C67,126 63,122 63,117 V115 C63,112 65,110 68,110 Z" />
+    <path
+        android:fillColor="@color/santap_primary"
+        android:pathData="M72,124 H168 C164,150 146,166 120,166 C94,166 76,150 72,124 Z" />
+    <path
+        android:fillAlpha="0.7"
+        android:fillColor="@color/santap_primary_container"
+        android:pathData="M88,140 C92,152 104,158 120,158 C136,158 148,152 152,140 C147,150 135,154 120,154 C105,154 93,150 88,140 Z" />
+
+    <!-- Kaca pembesar: pencarian tidak menemukan apa pun -->
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="@color/santap_primary"
+        android:strokeWidth="7"
+        android:pathData="M178,102 A30,30 0 1,1 178,162 A30,30 0 1,1 178,102 Z" />
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="@color/santap_primary"
+        android:strokeLineCap="round"
+        android:strokeWidth="11"
+        android:pathData="M200,154 L222,176" />
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="@color/santap_secondary"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:strokeWidth="4"
+        android:pathData="M170,120 C170,112 180,110 185,115 C190,120 187,128 180,131 L180,136" />
+    <path
+        android:fillColor="@color/santap_secondary"
+        android:pathData="M178,138 A3,3 0 1,1 178,144 A3,3 0 1,1 178,138 Z" />
+</vector>

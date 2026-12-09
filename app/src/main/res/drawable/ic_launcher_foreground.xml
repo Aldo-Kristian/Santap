@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <group
+        android:pivotX="54"
+        android:pivotY="54"
+        android:scaleX="0.78"
+        android:scaleY="0.78">
+
+        <!-- Uap -->
+        <path
+            android:fillColor="#00000000"
+            android:strokeColor="@color/santap_secondary"
+            android:strokeLineCap="round"
+            android:strokeWidth="4"
+            android:pathData="M42,34 C38,28 46,24 42,18" />
+        <path
+            android:fillColor="#00000000"
+            android:strokeColor="@color/santap_secondary"
+            android:strokeLineCap="round"
+            android:strokeWidth="4"
+            android:pathData="M54,32 C50,25 58,21 54,14" />
+        <path
+            android:fillColor="#00000000"
+            android:strokeColor="@color/santap_secondary"
+            android:strokeLineCap="round"
+            android:strokeWidth="4"
+            android:pathData="M66,34 C62,28 70,24 66,18" />
+
+        <!-- Nasi -->
+        <path
+            android:fillColor="@color/santap_accent"
+            android:pathData="M31,52 C33,39 43,33 54,33 C65,33 75,39 77,52 Z" />
+
+        <!-- Daun -->
+        <path
+            android:fillColor="@color/santap_secondary"
+            android:pathData="M71,40 C75,34 82,35 84,39 C80,43 74,44 71,40 Z" />
+
+        <!-- Mangkuk -->
+        <path
+            android:fillColor="@color/santap_primary"
+            android:pathData="M22,50 H86 C88.2,50 90,51.8 90,54 V55 C90,58.9 86.9,62 83,62 H25 C21.1,62 18,58.9 18,55 V54 C18,51.8 19.8,50 22,50 Z" />
+        <path
+            android:fillColor="@color/santap_primary"
+            android:pathData="M25,60 H83 C80.5,76 69,86 54,86 C39,86 27.5,76 25,60 Z" />
+        <path
+            android:fillAlpha="0.7"
+            android:fillColor="@color/santap_primary_container"
+            android:pathData="M34,70 C37,77 45,81 54,81 C63,81 71,77 74,70 C71,75 63,78 54,78 C45,78 37,75 34,70 Z" />
+    </group>
+</vector>

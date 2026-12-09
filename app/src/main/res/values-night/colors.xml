@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Palet gelap "Santap" — final dari project lead. -->
+    <color name="santap_primary">#FF9B5E</color>
+    <color name="santap_on_primary">#3A1500</color>
+    <color name="santap_primary_container">#5C2200</color>
+    <color name="santap_secondary">#7FD083</color>
+    <color name="santap_accent">#F2B84B</color>
+    <color name="santap_background">#1C1714</color>
+    <color name="santap_surface">#2A231F</color>
+    <color name="santap_text_primary">#F4EBE2</color>
+    <color name="santap_text_secondary">#BFB2A7</color>
+    <color name="santap_placeholder">#3A322C</color>
+    <color name="santap_ripple">#33FF9B5E</color>
+
+    <color name="santap_on_secondary">#08210B</color>
+    <color name="santap_fav_scrim">#CC2A231F</color>
+    <color name="santap_divider">#33FF9B5E</color>
+    <color name="santap_shadow">#66000000</color>
+    <color name="santap_toolbar_subtitle">#E63A1500</color>
+    <color name="ic_launcher_background">#1C1714</color>
+</resources>

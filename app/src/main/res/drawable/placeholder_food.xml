@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="300dp"
+    android:height="300dp"
+    android:viewportWidth="300"
+    android:viewportHeight="300">
+
+    <path
+        android:fillColor="@color/santap_placeholder"
+        android:pathData="M0,0h300v300h-300z" />
+
+    <group
+        android:pivotX="150"
+        android:pivotY="150"
+        android:scaleX="2.0"
+        android:scaleY="2.0">
+        <path
+            android:fillAlpha="0.45"
+            android:fillColor="#00000000"
+            android:strokeAlpha="0.45"
+            android:strokeColor="@color/santap_secondary"
+            android:strokeLineCap="round"
+            android:strokeWidth="3"
+            android:pathData="M42,34 C38,28 46,24 42,18" />
+        <path
+            android:fillAlpha="0.45"
+            android:fillColor="#00000000"
+            android:strokeAlpha="0.45"
+            android:strokeColor="@color/santap_secondary"
+            android:strokeLineCap="round"
+            android:strokeWidth="3"
+            android:pathData="M54,32 C50,25 58,21 54,14" />
+        <path
+            android:fillAlpha="0.45"
+            android:fillColor="#00000000"
+            android:strokeAlpha="0.45"
+            android:strokeColor="@color/santap_secondary"
+            android:strokeLineCap="round"
+            android:strokeWidth="3"
+            android:pathData="M66,34 C62,28 70,24 66,18" />
+        <path
+            android:fillAlpha="0.4"
+            android:fillColor="@color/santap_accent"
+            android:pathData="M31,52 C33,39 43,33 54,33 C65,33 75,39 77,52 Z" />
+        <path
+            android:fillAlpha="0.4"
+            android:fillColor="@color/santap_primary"
+            android:pathData="M22,50 H86 C88.2,50 90,51.8 90,54 V55 C90,58.9 86.9,62 83,62 H25 C21.1,62 18,58.9 18,55 V54 C18,51.8 19.8,50 22,50 Z" />
+        <path
+            android:fillAlpha="0.4"
+            android:fillColor="@color/santap_primary"
+            android:pathData="M25,60 H83 C80.5,76 69,86 54,86 C39,86 27.5,76 25,60 Z" />
+    </group>
+</vector>

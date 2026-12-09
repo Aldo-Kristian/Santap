@@ -1,0 +1,22 @@
+# Gradle / build
+.gradle/
+build/
+app/build/
+captures/
+.externalNativeBuild/
+.cxx/
+*.iml
+
+# Android Studio / IDEA
+.idea/
+*.hprof
+*.log
+
+# Local configuration (jangan pernah di-commit)
+local.properties
+keystore.properties
+*.jks
+
+# OS
+.DS_Store
+Thumbs.db

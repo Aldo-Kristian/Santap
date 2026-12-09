@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+
+    <!-- Hanya override ikon system bar; palet & atribut lain diwarisi dari Base.Theme.Santap
+         (resource warna otomatis memakai values-night/colors.xml). -->
+    <style name="Theme.Santap" parent="Base.Theme.Santap" tools:targetApi="31">
+        <item name="android:windowLightStatusBar">true</item>
+    </style>
+
+</resources>

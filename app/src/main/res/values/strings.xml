@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Santap</string>
+    <string name="tagline">Galeri Resep Nusantara</string>
+
+    <!-- Beranda -->
+    <string name="search_hint">Cari makanan...</string>
+    <string name="cd_search">Kolom pencarian resep</string>
+    <string name="cd_clear_search">Hapus kata pencarian</string>
+    <string name="cd_recipe_photo">Foto resep</string>
+    <string name="cd_favorite_add">Tambah ke favorit</string>
+    <string name="cd_favorite_remove">Hapus dari favorit</string>
+
+    <!-- Kategori -->
+    <string name="category_all">Semua</string>
+    <string name="category_nasi">Nasi</string>
+    <string name="category_sup">Sup</string>
+    <string name="category_sate">Sate</string>
+    <string name="category_salad">Salad</string>
+    <string name="category_dessert">Dessert</string>
+    <string name="category_other">Lainnya</string>
+    <string name="category_favorite">Favorit</string>
+
+    <!-- Empty state -->
+    <string name="empty_title">Resep tidak ditemukan</string>
+    <string name="empty_subtitle">Coba kata kunci lain atau reset pencarian untuk melihat semua resep lezat kami.</string>
+    <string name="reset_search">Reset pencarian</string>
+
+    <!-- Detail -->
+    <string name="detail_title">Detail Resep</string>
+    <string name="by_author">Oleh %1$s</string>
+    <string name="cd_back">Kembali ke daftar resep</string>
+    <string name="duration_label">Durasi memasak</string>
+    <string name="servings_label">Porsi</string>
+    <string name="ingredients_title">Bahan-bahan</string>
+    <string name="steps_title">Cara Membuat</string>
+    <string name="format_minutes">%1$d menit</string>
+    <string name="format_servings">%1$d porsi</string>
+    <string name="menu_favorite">Favorit</string>
+    <string name="detail_loading">Memuat resep…</string>
+
+    <!-- Umum -->
+    <string name="pull_to_refresh">Tarik untuk menyegarkan</string>
+    <string name="refreshing">Menyegarkan…</string>
+    <string name="cd_app_logo">Logo Santap, mangkuk dengan uap</string>
+    <string name="cd_step_number">Nomor langkah</string>
+    <string name="step_number_description">Langkah %1$d</string>
+    <string name="skeleton_loading">Memuat daftar resep…</string>
+</resources>
